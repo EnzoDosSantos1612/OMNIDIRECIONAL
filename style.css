@@ -1,0 +1,115 @@
+:root{
+  --bg:#081125;
+  --panel:#0f2230;
+  --accent:#00d1b2;
+  --muted:#a8c0cf;
+}
+
+html,body{
+  height:100%;
+  margin:0;
+  font-family:"Orbitron", "Inter", Roboto, Arial, sans-serif;
+  background:var(--bg);
+  color:#e6eef6;
+}
+
+/* 🔷 Cabeçalho da marca */
+.brand {
+  text-align:center;
+  margin-top:20px;
+  margin-bottom:10px;
+}
+.brand-name {
+  font-size:64px;
+  letter-spacing:4px;
+  background:linear-gradient(90deg,#00fff6,#00d1b2,#00a3ff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  text-shadow:0 0 25px rgba(0,255,255,0.2);
+  font-weight:800;
+}
+.brand-sub {
+  color:var(--muted);
+  font-size:15px;
+  margin-top:-6px;
+  letter-spacing:1px;
+}
+
+.wrap{
+  display:flex;
+  gap:20px;
+  padding:20px;
+  align-items:flex-start;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:12px;
+  padding:12px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.6);
+  width:760px;
+}
+
+canvas{
+  display:block;
+  border-radius:10px;
+  background:linear-gradient(180deg, rgba(0,0,0,0.15), rgba(255,255,255,0.02));
+}
+
+.controls{
+  width:300px;
+  padding:12px;
+  background:var(--panel);
+  border-radius:12px;
+  color:var(--muted);
+}
+
+h1,h2{margin:0 0 8px 0;font-size:18px}
+p.small{margin:6px 0;color:var(--muted);font-size:13px}
+
+.kbd{
+  display:inline-block;
+  padding:6px 8px;
+  background:#091826;
+  border-radius:6px;
+  margin:0 6px 6px 0;
+  font-weight:700;
+  color:#bfeee0;
+  border:1px solid rgba(255,255,255,0.03);
+}
+
+.stat{
+  display:flex;
+  justify-content:space-between;
+  margin:8px 0;
+  padding:8px;
+  background:rgba(255,255,255,0.02);
+  border-radius:8px;
+  font-size:13px;
+}
+
+.footer{
+  font-size:12px;
+  color:var(--muted);
+  margin-top:8px;
+}
+
+.wheel-bar{
+  height:8px;
+  background:rgba(255,255,255,0.06);
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.wheel-fill{
+  height:100%;
+  background:linear-gradient(90deg,var(--accent),#56e0c7);
+  width:0%;
+}
+
+.label{
+  font-size:12px;
+  color:var(--muted);
+}

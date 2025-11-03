@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Axion Tech — Esteira Omnidirecional</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="brand">
+    <h1 class="brand-name">Axion Tech</h1>
+    <p class="brand-sub">Tecnologia Omnidirecional para Games</p>
+  </header>
+
+  <div class="wrap">
+    <div class="card">
+      <h2>Simulação: Esteira Omnidirecional (3 módulos)</h2>
+      <p class="small">
+        Use <span class="kbd">W/A/S/D</span> ou <span class="kbd">↑/←/↓/→</span> para "andar".  
+        A esteira moverá a superfície para manter você no centro.<br>
+        Mostramos as velocidades das 3 rodas (ω) e a rotação visual delas.
+      </p>
+      <canvas id="c" width="760" height="540"></canvas>
+      <div class="footer">
+        Modelo simplificado: a física é ilustrativa (escala arbitrária). Não é um controlador real.
+      </div>
+    </div>
+
+    <div class="controls">
+      <h2>Controles & leitura</h2>
+      <p class="small">
+        Teclas: <span class="kbd">W</span> avança; <span class="kbd">S</span> recua; 
+        <span class="kbd">A</span>/<span class="kbd">D</span> se desloca lateralmente.  
+        Segure shift para aumentar velocidade.
+      </p>
+
+      <div class="stat"><div class="label">Velocidade desejada (user):</div><div id="userVel">0,0</div></div>
+      <div class="stat"><div class="label">Velocidade da superfície (vx,vy):</div><div id="surfVel">0,0</div></div>
+
+      <div style="margin-top:10px;">
+        <div class="label">Rodas (ângulos):</div>
+        <div style="margin-top:8px;">
+          <div class="label">Roda 1 (0°) — ω: <span id="w0">0</span></div>
+          <div class="wheel-bar"><div id="f0" class="wheel-fill"></div></div>
+          <div class="label">Roda 2 (120°) — ω: <span id="w1">0</span></div>
+          <div class="wheel-bar"><div id="f1" class="wheel-fill"></div></div>
+          <div class="label">Roda 3 (240°) — ω: <span id="w2">0</span></div>
+          <div class="wheel-bar"><div id="f2" class="wheel-fill"></div></div>
+        </div>
+      </div>
+
+      <div style="margin-top:12px;" class="small">
+        <strong>Legenda:</strong> a "velocidade do usuário" é o input (o que ele tenta andar).  
+        A esteira aplica uma velocidade de piso contrária para manter o centro.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
